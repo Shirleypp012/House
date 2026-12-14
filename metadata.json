@@ -1,0 +1,6 @@
+{
+  "name": "鹭岛安居 · 厦门租房",
+  "description": "厦门本地直租与合租社区平台，支持思明、湖里、集美、海沧、同安、翔安六区瀑布流找房、自由发帖存草稿、租房群交流与实时私信。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
